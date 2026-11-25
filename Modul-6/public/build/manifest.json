@@ -1,0 +1,32 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-CLjMsStF.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/css/library.css": {
+    "file": "assets/library-Cx0TK2cH.css",
+    "name": "library",
+    "names": [
+      "library.css"
+    ],
+    "src": "resources/css/library.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-Bk8Plnzc.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  },
+  "resources/js/buku.js": {
+    "file": "assets/buku-YvAJQrhM.js",
+    "name": "buku",
+    "src": "resources/js/buku.js",
+    "isEntry": true
+  }
+}

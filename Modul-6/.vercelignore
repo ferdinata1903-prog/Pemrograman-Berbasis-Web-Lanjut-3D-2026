@@ -1,0 +1,10 @@
+/vendor
+/node_modules
+.env
+.env.*
+.git
+/tests
+/storage/logs
+CLAUDE.md
+AGENTS.md
+boost.json
